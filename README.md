@@ -197,8 +197,8 @@ Prerequisites: Node.js, npm, a MongoDB database, and an email service configured
 1. Clone the repository and install dependencies.
 
    ```bash
-   git clone https://github.com/rI-PROG7/project-task-management-api.git
-   cd project-task-management-api
+   git clone https://github.com/rI-PROG7/project-management-backend.git
+   cd project-management-backend
    npm ci
    ```
 
@@ -215,7 +215,7 @@ Prerequisites: Node.js, npm, a MongoDB database, and an email service configured
 
    Configure the database connection, port and email service using the environment variable names expected by the project's server entry point, database configuration and mail utility. The complete configuration and startup script still need to be documented.
 
-3. 3. Start the development server:
+3. Start the development server:
 
    ```bash
    npm run dev
