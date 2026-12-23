@@ -20,9 +20,11 @@ app.use(
 import healthcheckroutes from "./routes/healthcheckroutes.js";
 import authroute from "./routes/authroute.js";
 import cookieParser from "cookie-parser";
+import projectRoutes from "./routes/project_routes.js";
 
 app.use("/api/v1/healthcheck", healthcheckroutes);
 app.use("/api/v1/auth", authroute);
+app.use("/api/v1/projects", projectRoutes);
 
 app.get("/", (req, res) => {
   res.send("Welcome to the app folder");

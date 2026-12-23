@@ -8,16 +8,19 @@ import {
   resetForgotPassword,
   changeCurrentPassword,
   userChangeCurrentPasswordValidate,
-  userForgotPasswordValidator,
-  userResetForgotPasswordValidator,
   verifyEmail,
 } from "../controllers/authcontrollers.js";
-import { validate } from "../middlewares/validator.js";
-import { userRegisterValidator } from "../middlewares/index.js";
 import { login } from "../controllers/authcontrollers.js";
-import { userLoginValidator } from "../middlewares/index.js";
-import { verifyJWT } from "../middlewares/authmiddleware.js";
 import { logoutUser } from "../controllers/authcontrollers.js";
+import { validate } from "../middlewares/validator.js";
+import {
+  userRegisterValidator,
+  userLoginValidator,
+  userForgotPasswordValidator,
+  userResetForgotPasswordValidator,
+} from "../validators/index.js";
+
+import { verifyJWT } from "../middlewares/authmiddleware.js";
 import { forgotPasswordMailgenContent } from "../utils/mail.js";
 
 const router = Router();
